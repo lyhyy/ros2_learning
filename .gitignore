@@ -1,0 +1,12 @@
+# ROS 2 / colcon 构建产物（不进版本库）
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+.idea/
